@@ -1,6 +1,11 @@
 {
   "analisados": [
     {
+      "versao": "0.42.0",
+      "visto": "2026-12-30",
+      "sha256": "f9b624533300183b19b6cea107c53af0716572ae31ec213eb692467b5c916fd2"
+    },
+    {
       "versao": "0.41.0",
       "visto": "2026-12-29",
       "sha256": "47e36c9af9d1ee29d5fba5a45e118d81f45919c901077df8ea753ae2e86e40d2"
@@ -94,11 +99,6 @@
       "versao": "0.30.0",
       "visto": "2026-12-23",
       "sha256": "f267c5dcbf9f2dd548b1e89dbea7106cf78ffbfc4e6dbce2509f0f214923e2ee"
-    },
-    {
-      "versao": "0.29.4",
-      "visto": "2026-12-23",
-      "sha256": "4294ecc7f67b5258272f4bd63db849f1ba9b52eb75de486fc95c14a92946a64e"
     }
   ]
 }
